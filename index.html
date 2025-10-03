@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegance Salon - Belleza y Estilo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-spa"></i>
+                <span>Elegance Salon</span>
+            </div>
+            <nav>
+                <ul class="desktop-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+        <div class="mobile-nav">
+            <div class="mobile-nav-close">
+                <i class="fas fa-times"></i>
+            </div>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-background-text">Elegance Salon</div>
+        <div class="hero-content">
+            <h1>Transforma tu Belleza con Nosotros</h1>
+            <p>Descubre el arte de la belleza en nuestro salón premium en el corazón de La Paz. Servicios de alta calidad con los mejores profesionales del sector.</p>
+            <a href="#contacto" class="btn">Reserva tu Cita</a>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="carousel-section" id="galeria">
+        <h2 class="section-title">Nuestra Galería</h2>
+        <div class="carousel-container">
+            <div class="carousel" id="carousel">
+                <div class="carousel-slide">
+                    <img src="images/peinados-elegantes.webp" alt="Peinados Elegantes">
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/Tratamiento-capilar.jpg" alt="Tratamientos Capilares">
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/Maquillaje-profesional.webp" alt="Maquillaje Profesional">
+                </div>
+                <div class="carousel-slide">
+                    <img src="images/Manicura-y-pedicura.jpg" alt="Manicura y Pedicura">
+                </div>
+            </div>
+            <button class="carousel-nav prev" id="prevBtn">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="carousel-nav next" id="nextBtn">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="servicios">
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-cut"></i>
+                </div>
+                <h3>Cortes de Cabello</h3>
+                <p>Cortes modernos y clásicos para hombres y mujeres. Estilistas expertos que realzan tu estilo natural.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h3>Coloración</h3>
+                <p>Técnicas avanzadas de coloración, mechas, balayage y tratamientos de color personalizados.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-spa"></i>
+                </div>
+                <h3>Tratamientos Capilares</h3>
+                <p>Hidratación profunda, keratina, botox capilar y tratamientos reconstructivos para cabello dañado.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-nail-polish"></i>
+                </div>
+                <h3>Manicura y Pedicura</h3>
+                <p>Servicios completos de uñas con productos de alta calidad y diseños personalizados.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-makeup-brush"></i>
+                </div>
+                <h3>Maquillaje</h3>
+                <p>Maquillaje profesional para eventos especiales, bodas y sesiones fotográficas.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-wand-magic-sparkles"></i>
+                </div>
+                <h3>Depilación</h3>
+                <p>Servicios de depilación con cera, láser y métodos tradicionales para una piel suave y perfecta.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="nosotros">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Sobre Nosotros</h2>
+                <p>En Elegance Salon, creemos que la belleza es una forma de expresión personal. Fundado en 2015, hemos dedicado años a perfeccionar el arte de la belleza y el cuidado personal para la mujer y el hombre paceño.</p>
+                <p>Nuestro equipo de profesionales altamente capacitados está comprometido con la excelencia y la satisfacción de cada cliente. Utilizamos solo los mejores productos del mercado y las técnicas más innovadoras para garantizar resultados excepcionales.</p>
+                <p>Más que un salón de belleza, somos una comunidad donde cada cliente se siente especial, valorado y hermoso. ¡Ven y descubre la diferencia Elegance!</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1557862921-37829c790f19?q=80&w=2071&auto=format&fit=crop" alt="Nuestro Equipo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contacto">
+        <h2 class="section-title">Contáctanos</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Información de Contacto</h3>
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <h4>Dirección</h4>
+                        <p>Avenida Montenegro 789, San Miguel</p>
+                        <p>La Paz, Bolivia</p>
+                    </div>
+                </div>
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <h4>Teléfono</h4>
+                        <p>+591 (2) 212-3456</p>
+                        <p>+591 (7) 7123-4567</p>
+                    </div>
+                </div>
+                <div class="contact-detail">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div>
+                        <h4>Horario</h4>
+                        <p>Lunes a Viernes: 9:00 - 20:00</p>
+                        <p>Sábados: 10:00 - 18:00</p>
+                        <p>Domingos: Cerrado</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nombre Completo" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Correo Electrónico" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Teléfono">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Mensaje"></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="copyright">&copy; 2024 Elegance Salon. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
